@@ -11,7 +11,7 @@ let watchlist = JSON.parse(localStorage.getItem("watchlist")) || [];
 async function renderMovie() {
     const movieTitle = search.value
 
-    const res = await fetch(`http://www.omdbapi.com/?apikey=bf57995d&s=${movieTitle}&type=movie`)
+    const res = await fetch(`https://www.omdbapi.com/?apikey=bf57995d&s=${movieTitle}&type=movie`)
     const data = await res.json()
 
     movieSearch = data.Search
